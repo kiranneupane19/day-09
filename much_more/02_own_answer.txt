@@ -1,0 +1,11 @@
+a. An array has 3 items. What is the index of the last one?
+-> The index is 2 because array indexing starts from 0, not 1.
+
+b. Does push make a new array, or change the old one?
+-> it change the old one by adding a element at the end of an array.
+
+c. What type does JSON.stringify hand back?
+-> JSON.stringify() returns a string.
+
+d. Why does JSON.parse fail on {'item': 'Hotel'}?
+-> Because JSON requires double quotes around property names and string values. Single quotes are not valid JSON syntax.
